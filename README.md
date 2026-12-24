@@ -1,5 +1,5 @@
 # Capstone_3
-POWER BI
+# POWER BI
 
 # Analysis with Power BI 
  ## Project Overview
@@ -8,7 +8,7 @@ For this project, I cleaned, modeled, analyzed, and visualized business-related 
 # Requirements
 - This capstone project includes all of the following:
 
-Power BI report analyzing the provided sales data, including:
+# Power BI report analyzing the provided sales data, including:
 
 1. A line chart showing sales trends over the full period covered in the data
 
@@ -18,11 +18,11 @@ Power BI report analyzing the provided sales data, including:
 
 4. A list of top-selling books, including author names, for my region (general audience, excluding textbooks)
 
-Report structure:
+# Report structure:
 
-At least two pages
+- At least two pages
 
-Each page contains a descriptive header
+- Each page contains a descriptive header
 
 # Tools & Skills Used
 - Power BI Desktop — report building and visualization
